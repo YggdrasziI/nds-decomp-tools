@@ -265,7 +265,7 @@ def main():
     mb.load_kernel32()
     source = a.source
     if a.like:
-        root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+        root = mb.ROOT
         dst = os.path.join(root, "build", "micro", os.path.basename(a.source))
         os.makedirs(os.path.dirname(dst), exist_ok=True)
         shutil.copy(a.source, dst)
